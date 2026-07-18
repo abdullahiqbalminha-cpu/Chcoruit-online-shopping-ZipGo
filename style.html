@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chocoruit | ZipGo</title>
+  </head>
+  <style>
+    /*cahnge the body text color*/
+    body{
+        color: black;
+    }
+    /*Header*/
+    #header {
+      width: 100%;
+      height: 70px;
+      background-color: rgba(245, 245, 245, 0.692);
+      border-radius: 10px 10px 0 0;
+      padding: 3px;
+      opacity: calc(1);
+      color: hsl(0, 59%, 41%);
+      border: 1px solid #ddd;
+    }
+    .header-head {
+      font-size: 40px;
+      margin-left: 10px;
+      display: inline;
+      margin-top: 15px;
+    }
+    .header-a-one {
+      margin-left: 900px;
+      margin-top: 15px;
+    }
+    .header-a-two {
+      margin-top: 15px;
+    }
+    .header-a-three {
+      margin-top: 15px;
+    }
+    a {
+      font-size: 20px;
+      text-decoration: none;
+      font-style: underline;
+      position: relative;
+      margin-left: 10px;
+      cursor: pointer;
+    }
+    a::after {
+      content: "";
+      background-color: #000fff;
+      position: absolute;
+      height: 2px;
+      width: 100%;
+      left: 0;
+      bottom: 0;
+      margin-top: 10px;
+      transform: scaleX(0);
+      transition: 0.4s;
+    }
+    a:hover::after {
+      transform: scaleX(1);
+      transform: scale(1.01);
+    }
+    a:hover {
+      color: #000fff;
+    }
+    /*Body*/
+    .div-one,
+    .div-two,
+    .div-three,
+    .div-four,
+    .div-five
+    {
+        text-align: center;
+        margin: 20px;
+        height: 300px;
+        width: 320px;
+        border: 1px solid #ddd;
+        background-color: rgba(245, 245, 245, 0.692);
+        border-radius: 10px;
+        display: inline-block;
+    }
+    .div-one:hover,
+    .div-two:hover,
+    .div-three:hover,
+    .div-four:hover,
+    .div-five:hover
+    {
+      transform: scale(1.01);
+      transition: 1ms;
+    }
+    /*footer*/
+    .div-final{
+      width: 100%;
+      height: 80px;
+      border: 1px solid #ddd;
+      border-radius: 0 0 10px 10px;
+      background-color: rgba(245, 245, 245, 0.692);
+    }
+    .div-final:hover{
+      transform: scale(1.001);
+      transition: 0.4ms;
+    }
+    footer{
+      font-weight: bold;
+      text-align: center;
+      font-size: 20px;
+      margin-top: 20px;
+      cursor: pointer;
+    }
+    button{
+      width: 120px;
+      height: 30px;
+      background-color: rgb(224, 70, 70);
+      border-radius: 30px;
+      color: #fff;
+      border: 1px solid #ddd;
+      outline: none;
+    }
+    button:hover{
+      border: 1px solid #dddd;
+      background-color: brown;
+    }
+  </style>
+  <body id="body">
+    <!--Header-->
+    <nav id="header">
+      <h1 class="header-head">Chocoruit</h1>
+      <a class="header-a-one" onclick="choco()">Chocolate</a>
+      <a onclick="bev()">Beverages</a>
+      <a onclick="oth()">Other</a>
+      <a class="header-a-two" onclick="dark()">Dark</a>
+      <a class="header-a-three" onclick="light()">Light</a>
+    </nav>
+    <!--Body-->
+    <div class="div-one" id="one">
+      <h1>Mars</h1>
+      <h3>80G</h3>
+      <p id="first">Rs.120.00</p>
+      <button id="btn-one" onclick="mars()">Buy</button>
+    </div>
+    <div class="div-two" id="two">
+      <h1>Snikers</h1>
+      <h3>120G</h3>
+      <p id="second">Rs.150.00</p>
+      <button id="btn-two" onclick="snikers()">Buy</button>
+    </div>
+    <div class="div-three" id="three">
+      <h1>Kitkat</h1>
+      <h3>90G</h3>
+      <p id ="third">Rs.800.00</p>
+      <button id="btn-three" onclick="kitkat()">Buy</button>
+    </div>
+    <div class="div-four" id="four">
+      <h1>Tony's</h1>
+      <h3>120G</h3>
+      <p id="fourth">Rs.750.00</p>
+      <button id="btn-four" onclick="tony()">Buy</button>
+    </div>
+    <div class="div-five" id="five">
+      <h1>Kitkat</h1>
+      <h3>120G</h3>
+      <p id fifith>Rs.300.00</p>
+      <button id="btn-five" onclick="kit()">Buy</button>
+    </div>
+    <div class="div-six" id="six"></div>
+    <!--Footer-->
+    <div class="div-final" id="final">
+      <footer>Chocoruit||🌐🛍 ZipGo||<a onclick="webcompiler()">Webcompiler</a>||.com</footer>
+    </div>
+  </body>
+  <script>
+    //Total dark and light
+    //Dark mode
+    function dark() {
+      const dark1 = (header.style.backgroundColor = "#2e2d2d");
+      const dark2 = (header.style.border = "1px solid #2e2d2d");
+      const dark3 = (body.style.backgroundColor = "#000");
+      const dark4 = (body.style.color = "#fff");
+      const dark5 = (one.style.background = "#2e2d2d");
+      const dark6 = (one.style.border = "1px solid #2e2d2d");
+      const dark7 = (two.style.background = "#2e2d2d");
+      const dark8 = (two.style.border = "1px solid #2e2d2d");
+      const dark9 = (three.style.background = "#2e2d2d");
+      const dark10 = (three.style.border = "1px solid #2e2d2d");
+      const dark11 = (four.style.background = "#2e2d2d");
+      const dark12 = (four.style.border = "1px solid #2e2d2d");
+      const dark13 = (five.style.background = "#2e2d2d");
+      const dark14 = (five.style.border = "1px solid #2e2d2d");
+      const darkfinal = (final.style.backgroundColor = "#2e2d2d");
+      const darkfinal1 = (final.style.border = "1px solid #2e2d2d");
+    }
+    //Light mode
+    function light() {
+      const light1 = (header.style.backgroundColor = "rgba(245, 245, 245, 0.692)");
+      const light2 = (header.style.border = "1px solid #ddd");
+      const light3 = (body.style.backgroundColor = "#fff");
+      const light4 = (body.style.color = "#000");
+      const light5 = (one.style.background = "rgba(245, 245, 245, 0.692)");
+      const light6 = (one.style.border = "1px solid #ddd");
+      const light7 = (two.style.background = "rgba(245, 245, 245, 0.692)");
+      const light8 = (two.style.border = "1px solid #ddd");
+      const light9 = (three.style.background = "rgba(245, 245, 245, 0.692)");
+      const light10 = (three.style.border = "1px solid #ddd");
+      const light11 = (four.style.background = "rgba(245, 245, 245, 0.692)");
+      const light12 = (four.style.border = "1px solid #ddd");
+      const light13 = (five.style.background = "rgba(245, 245, 245, 0.692)");
+      const light14 = (five.style.border = "1px solid #ddd");
+      const lightfinal = (final.style.backgroundColor = "rgba(245, 245, 245, 0.692)");
+      const lightfinal1= (final.style.border = "1px solid rgba(245, 245, 245, 0.692)");
+    }
+    //Compair
+    //with Id
+    var header = document.getElementById("header");
+    var body = document.getElementById("body");
+    var one = document.getElementById("one");
+    var two = document.getElementById("two");
+    var three = document.getElementById("three");
+    var four = document.getElementById("four");
+    var five = document.getElementById("five");
+    var ma = document.getElementById("btn-one");
+    var sn = document.getElementById("btn-two");
+    var kitk = document.getElementById("btn-three");
+    var to = document.getElementById("btn-four");
+    var ki = document.getElementById("btn-five");
+    var fi = document.getElementById("first");
+    var sec = document.getElementById("second");
+    var thi = document.getElementById("third");
+    var fou = document.getElementById("fourth");
+    var fif = document.getElementById("fifth");
+    var final = document.getElementById("final");
+    //function btn
+    //function webcompiler
+    //footer link
+    function webcompiler(){
+      window.location.href = "https://abdullah95.neocities.org/webcompiler/demo";
+    }
+  </script>
+</html>
